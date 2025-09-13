@@ -1,0 +1,16 @@
+# Windows Installed Applications Scanner - Requirements
+# 
+# This script uses only Python standard library modules.
+# No external dependencies are required.
+#
+# Standard library modules used:
+# - winreg: Windows Registry access
+# - sys: System-specific parameters and functions
+# - typing: Type hints support (Python 3.5+)
+#
+# Minimum Python version: 3.7
+# Recommended Python version: 3.8+
+#
+# Platform requirement: Windows only
+#
+# Note: No pip install required. Just run the script directly with Python.
